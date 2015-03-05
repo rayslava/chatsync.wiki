@@ -1,0 +1,36 @@
+App uses plain ".ini"-like configuration format
+
+```ini
+[general]
+[hub]
+name=Hub1
+[channel]
+type=irc
+direction=inout
+name=IrcConnection
+server=irc.freenode.net
+port=6667
+channel=chatsync
+nickname=csb
+[channel]
+type=tox
+name=ToxConnection
+direction=inout
+datafile=/tmp/toxdata
+```
+
+## Supported directives
+### Hub
+`name` just internal hub name. Makes no sense actually
+### channel
+`type` channel type — irc,tox,file
+`name` channel name — internal connection name. Makes no sense either
+`direction` channel direction — input,output,inout. Messages from inputs are directed into outputs.
+
+## Tox channel directives
+`datafile` path to file with tox data to keep
+
+## Irc channel options
+`server` , `port` irc server and port to connect to
+`channel` channel name **without leading #**
+`nickname` bot nickname
