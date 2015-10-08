@@ -24,13 +24,24 @@ datafile=/tmp/toxdata
 `name` just internal hub name. Makes no sense actually
 ### channel
 `type` channel type — irc,tox,file
+
 `name` channel name — internal connection name. Makes no sense either
+
 `direction` channel direction — input,output,inout. Messages from inputs are directed into outputs.
 
 ## Tox channel directives
 `datafile` path to file with tox data to keep
 
+`nickname` bot nickname
+
+`ipv6` ipv6 enabled or not
+
+Bootstrapping parameters:
+`bootstrap_address`, `bootstrap_port`, `bootstrap_key` can be borrowed from [tox wiki](https://wiki.tox.chat/users/nodes?s[]=bootstrap&s[]=nodes)
+
 ## Irc channel options
 `server` , `port` irc server and port to connect to
+
 `channel` channel name **without leading #**
+
 `nickname` bot nickname
