@@ -2,6 +2,7 @@ App uses plain ".ini"-like configuration format
 
 ```ini
 [general]
+tick_timeout=120000
 [hub]
 name=Hub1
 [channel]
@@ -20,6 +21,8 @@ datafile=/tmp/toxdata
 ```
 
 ## Supported directives
+### general
+`tick_timeout` the time before two `tick`s in main loop in milliseconds. E.g. exit from application happens at the end of the tick. Defaults to 2 minutes.
 ### Hub
 `name` just internal hub name. Makes no sense actually
 ### channel
